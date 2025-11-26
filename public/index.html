@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 Seoul Marathon Event</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>2025 Seoul Marathon</h1>
+            <p class="tagline">Run for Your Dreams</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="event-info">
+                <h2>Event Information</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Date</strong>
+                        <p>March 17, 2025 (Sunday)</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Location</strong>
+                        <p>Seoul Olympic Park</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Start Time</strong>
+                        <p>07:00 AM</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Categories</strong>
+                        <p>Full (42.195km), Half (21km), 10K</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="registration">
+            <h2>Registration</h2>
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category *</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="full">Full Marathon (42.195km)</option>
+                        <option value="half">Half Marathon (21km)</option>
+                        <option value="10k">10K Run</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit">Register Now</button>
+            </form>
+
+            <div id="message" class="message"></div>
+        </section>
+
+        <section class="stats">
+            <h2>Current Registrations</h2>
+            <div id="registrationCount" class="count">Loading...</div>
+        </section>
+
+        <section class="details">
+            <h2>Race Details</h2>
+            <div class="details-grid">
+                <div class="detail-card">
+                    <h3>Full Marathon</h3>
+                    <p>42.195 km course through Seoul's scenic routes</p>
+                    <p class="price">Entry Fee: 50,000 KRW</p>
+                </div>
+                <div class="detail-card">
+                    <h3>Half Marathon</h3>
+                    <p>21 km course perfect for intermediate runners</p>
+                    <p class="price">Entry Fee: 35,000 KRW</p>
+                </div>
+                <div class="detail-card">
+                    <h3>10K Run</h3>
+                    <p>10 km course suitable for beginners</p>
+                    <p class="price">Entry Fee: 25,000 KRW</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Seoul Marathon Event. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
